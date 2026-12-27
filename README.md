@@ -1,3 +1,21 @@
+#EXTINF:-1 tvg-name="BIG BROTHER" group-title="Albania" , BIG BROTHER
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=25506320942a83c08d44c8
+#EXTINF:-1 tvg-name="BIG BROTHER 1" group-title="Albania" , BIG BROTHER 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=27579974836394c581d22d
+#EXTINF:-1 tvg-name="BIG BROTHER 1" group-title="Albania" , BIG BROTHER 1
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=27442178151a6fa7bab4ef
+#EXTINF:-1 tvg-name="BIG BROTHER 1 KS" group-title="Albania" , BIG BROTHER 1 KS
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=2163930146501f299993ea
+#EXTINF:-1 tvg-name="BIG BROTHER 2" group-title="Albania" , BIG BROTHER 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=38212591318bb321dacb56
+#EXTINF:-1 tvg-name="BIG BROTHER 2" group-title="Albania" , BIG BROTHER 2
+#EXTVLCOPT:http-user-agent=okhttp/4.11.0
+http://renetv.ipv64.de/live/play.php?stream=3828419079cb78044d75a3
 #EXTM3U
 #EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_13"
 #EXTINF:-1 tvg-id="BHT.1.ba" tvg-name="EX-YU: BHT 1" tvg-logo="https://i.ibb.co/brx3yJz/BHT.png" group-title="Bosna i Hercegovina",EX-YU: BHT 1
